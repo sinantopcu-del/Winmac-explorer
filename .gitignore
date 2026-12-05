@@ -1,0 +1,34 @@
+# Local search index and settings
+/data/
+
+# Build outputs
+/build/
+/dist/
+.build/
+DerivedData/
+*.app/
+*.dmg
+*.xcuserstate
+xcuserdata/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local dependencies and credentials
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# macOS metadata
+.DS_Store
+
+# Separate application in the original parent folder
+/WinPicFaxViewer/
